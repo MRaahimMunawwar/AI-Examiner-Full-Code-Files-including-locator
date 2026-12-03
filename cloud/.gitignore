@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+qwen_out/
+qwen_out.zip
+_selftest/
+_selftest2/

@@ -1,0 +1,57 @@
+{
+ "boxes": [
+  {
+   "id": "question_qclo_01",
+   "x1": 0,
+   "y1": 1605,
+   "x2": 2344,
+   "y2": 1756,
+   "kind": "question",
+   "q": "CLO #01",
+   "label": "CLO #01",
+   "question": "Identify and explain commonly used Qur'anic vocabulary, grammatical structures, and basic phrases to develop an understanding of selected Qur'anic verses.",
+   "votes": 3,
+   "pass": 0
+  },
+  {
+   "id": "question_qq1",
+   "x1": 0,
+   "y1": 1756,
+   "x2": 2344,
+   "y2": 1879,
+   "kind": "question",
+   "q": "Q1",
+   "label": "Q1",
+   "question": "Write down the meaning of the following words (24):",
+   "votes": 3,
+   "pass": 0
+  },
+  {
+   "id": "answer_qq1",
+   "x1": 0,
+   "y1": 1879,
+   "x2": 2344,
+   "y2": 3466,
+   "kind": "answer",
+   "q": "Q1",
+   "label": "Q1",
+   "votes": 3,
+   "pass": 0
+  }
+ ],
+ "meta": {
+  "page": "/kaggle/working/picked.jpg",
+  "width": 2344,
+  "height": 3512,
+  "backend": "hf",
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "passes": 3,
+  "stats": {
+   "passes": 3,
+   "kept": 4,
+   "dropped": 0
+  },
+  "seconds": 298.2,
+  "coord_space": "pixels, x1y1 exclusive x2y2"
+ }
+}

@@ -1,0 +1,4 @@
+# Identity transform: use this to test the crop pipeline without changing geometry.
+1 0 0
+0 1 0
+0 0 1

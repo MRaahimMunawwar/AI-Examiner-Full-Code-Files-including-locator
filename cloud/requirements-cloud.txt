@@ -1,0 +1,17 @@
+# Cloud side of the AI Examiner locator.
+# The C++ engine (../build-msvc/imgproc.exe, or the CMake build) does the cropping;
+# nothing here is needed to run it.
+
+# Required
+numpy>=1.24
+Pillow>=10.0
+
+# Only for --backend hf (Qwen3-VL weights on a GPU notebook).
+# Qwen3-VL needs transformers >= 4.57.0; on Colab install the pinned build.
+transformers>=4.57.0
+torch>=2.4
+accelerate>=0.34
+sentencepiece>=0.2.0
+
+# Optional: only if you re-run the grounding cookbook's helpers.
+# pip install git+https://github.com/huggingface/transformers   # latest, if 4.57 is not on the index yet

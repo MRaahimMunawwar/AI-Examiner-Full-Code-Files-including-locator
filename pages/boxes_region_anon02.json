@@ -1,0 +1,65 @@
+{
+ "boxes": [
+  {
+   "id": "question_qclo_01",
+   "x1": 0,
+   "y1": 1606,
+   "x2": 2344,
+   "y2": 1785,
+   "kind": "question",
+   "q": "CLO #01",
+   "label": "CLO #01",
+   "question": "Identify and explain commonly used Qur'anic vocabulary, grammatical structures, and basic phrases to develop an understanding of selected Qur'anic verses.",
+   "votes": 3,
+   "pass": 0
+  },
+  {
+   "id": "question_qq1",
+   "x1": 0,
+   "y1": 1778,
+   "x2": 2344,
+   "y2": 1922,
+   "kind": "question",
+   "q": "Q1",
+   "label": "Q1",
+   "question": "Write down the meaning of the following words (24):",
+   "votes": 3,
+   "pass": 0
+  },
+  {
+   "id": "answer_qq1",
+   "x1": 0,
+   "y1": 1918,
+   "x2": 2344,
+   "y2": 3512,
+   "kind": "answer",
+   "q": "Q1",
+   "label": "Q1",
+   "votes": 3,
+   "pass": 0
+  }
+ ],
+ "meta": {
+  "page": "C:\\Users\\MAAZ MUNAWER\\OneDrive - FAST National University\\Documents\\CS Master File\\FYP\\locator_engine\\pages\\Anonymous 01_1.jpg",
+  "width": 2344,
+  "height": 3512,
+  "backend": "hf",
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "passes": 3,
+  "stats": {
+   "passes": 3,
+   "kept": 4,
+   "dropped": 0
+  },
+  "seconds": 298.2,
+  "coord_space": "pixels, x1y1 exclusive x2y2",
+  "rescaled_from": "2344x3512",
+  "scale": [
+   1.1382,
+   1.0888
+  ],
+  "warped_to": "C:\\Users\\MAAZ MUNAWER\\OneDrive - FAST National University\\Documents\\CS Master File\\FYP\\data\\drive-download-20261001T164348Z-1-001\\Anonymous 02\\Anonymous 02_1.jpg",
+  "inliers": 618,
+  "method": "sift"
+ }
+}
