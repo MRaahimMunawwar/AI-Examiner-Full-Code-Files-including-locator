@@ -108,16 +108,21 @@ if base and pre_recs:
     check(all(r["prompt_box_id"] for r in pre_recs) == all(r["prompt_box_id"] for r in base),
          "prompt pairing is unchanged by the prefix")
 
-print("=== the fixture the earlier proof used (no regression) ===")
+print("=== the crop-gate fixture must still be REFUSED, not guessed ===")
+# The 48-box rule-grid fixture exists for the crop-quality gate, not for grading: its q values are
+# 'r01'..'r12', which never match ^Q\d+$. Mapping it must therefore fail loudly rather than align
+# the table to a scheme question by guesswork - that refusal is the behaviour being guarded.
 fix = load(FIXTURE)
+check(len(question_markers(fix)) == 0,
+     "the crop-gate fixture carries no Q-marker (q='r01'.. never matches ^Q\\d+$)")
 try:
-    fix_recs = map_answer_boxes(fix, index)
+    map_answer_boxes(fix, index)
     fix_err = None
 except SchemeMapError as e:
-    fix_recs, fix_err = None, e
-check(fix_err is None, "the fixture still maps (%s)" % (fix_err or "ok"))
-if fix_recs:
-    check(len(fix_recs) == 24, "24 fixture records (got %d)" % len(fix_recs))
+    fix_err = str(e)
+check(fix_err is not None and "no question-number marker" in fix_err,
+     "mapping it raises the documented refusal instead of guessing (%s)"
+     % (fix_err or "MAPPED - regression"))
 
 bad = [w for ok, w in results if not ok]
 print("\n%d checks, %d failed" % (len(results), len(bad)))

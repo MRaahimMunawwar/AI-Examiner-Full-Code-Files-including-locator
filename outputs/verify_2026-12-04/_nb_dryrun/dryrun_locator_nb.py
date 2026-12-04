@@ -162,12 +162,25 @@ open(os.path.join(out_dir, "Anonymous 02_1", "boxes.json"), "w").write("{}")
 argv_box = {}
 
 
+def _write_boxes(stem, doc):
+    d = os.path.join(out_dir, stem)
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "boxes.json"), "w", encoding="utf-8").write(json.dumps(doc))
+
+
+# A page the mapping step accepts (a question-heading box with q="Q1") and one it refuses.
+# NB: ids must not themselves look like a question number - scheme_index.question_markers tests
+# q, then label, then id against ^Q\s*0*(\d+)$, so an id of "q1" would be read as a marker.
+MARKED = {"boxes": [{"id": "question_heading", "kind": "question", "q": "Q1", "label": "r0c1"},
+                    {"id": "answer_r1c2", "kind": "answer", "label": "r1c2"}]}
+MARKLESS = {"boxes": [{"id": "question_r1c1", "kind": "question", "label": "r1c1"},
+                      {"id": "answer_r1c2", "kind": "answer", "label": "r1c2"}]}
+
+
 def stub_success(argv):
     argv_box["argv"] = argv
     for stem in ("Anonymous 02_1", "PageB"):
-        d = os.path.join(out_dir, stem)
-        os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, "boxes.json"), "w").write("{}")
+        _write_boxes(stem, MARKED)
     return 0
 
 
@@ -286,6 +299,47 @@ os.makedirs(empty)
 err, out = run_cell(C[18], {"os": os, "OUT": empty}, 18, show=3)
 note(err is not None and "nothing to review" in str(err),
      "cell 18 refuses when no page has a boxes.json (%s)" % err)
+
+print("=== scenario G: the post-run Q-heading check ===")
+# scheme_index.map_answer_boxes refuses a page whose boxes carry no question-heading box. The
+# propose cell has to say so NOW, while a locator re-run is still cheap - not after the OCR
+# session has already been paid for.
+
+
+def stub_marked(argv):
+    for stem in ("Anonymous 02_1", "PageB"):
+        _write_boxes(stem, MARKED)
+    return 0
+
+
+stub3 = types.ModuleType("subprocess")
+stub3.run = lambda argv, *a, **kw: types.SimpleNamespace(returncode=stub_marked(list(argv)))
+sys.modules["subprocess"] = stub3
+err, out = run_cell(C[16], ns4, 16, show=12)
+sys.modules["subprocess"] = real_sub
+note(err is None, "cell 16 completes when every page carries a heading box: %s" % (err or "ok"))
+note("pages with a Q-heading box: 2 of 2" in out, "cell 16 counts both heading boxes")
+note("WARNING: no question-heading box" not in out,
+     "cell 16 stays quiet when every page has a heading box")
+
+
+def stub_markless(argv):
+    for stem in ("Anonymous 02_1", "PageB"):
+        _write_boxes(stem, MARKLESS)
+    return 0
+
+
+stub4 = types.ModuleType("subprocess")
+stub4.run = lambda argv, *a, **kw: types.SimpleNamespace(returncode=stub_markless(list(argv)))
+sys.modules["subprocess"] = stub4
+err, out = run_cell(C[16], ns4, 16, show=12)
+sys.modules["subprocess"] = real_sub
+note(err is None, "cell 16 warns rather than aborting: %s" % (err or "ok"))
+note("pages with a Q-heading box: 0 of 2" in out, "cell 16 counts zero heading boxes")
+note('WARNING: no question-heading box (q/label like "Q1") in: Anonymous 02_1, PageB' in out,
+     "cell 16 names every marker-less page")
+note("map_answer_boxes" in out and "after the OCR session" in out,
+     "cell 16 explains the consequence (mapping refuses; the OCR session would be wasted)")
 
 bad = [w for ok, w in results if not ok]
 print("\n%d checks, %d failed" % (len(results), len(bad)))

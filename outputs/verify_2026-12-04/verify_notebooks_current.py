@@ -57,7 +57,10 @@ check(loc_cells == 22, "22 cells (got %d)" % loc_cells)
 for needle in ("MAX_SIDE   = 2344", "stage_bundle.py", "pack_crops.py", "PAGE_MISMATCH",
                "--resume", "--ids-include-page", "subprocess.run", "PAGES_DIR",
                "boxes.json for %s", "PREFLIGHT OK", "PREFLIGHT FAILED", "image_grid_thw",
-               "patch_size"):
+               "patch_size",
+               # the question-heading box that scheme_index.map_answer_boxes needs
+               "printed question heading line itself", "_has_marker",
+               "pages with a Q-heading box", "map_answer_boxes"):
     check(needle in loc, "mentions %r" % needle)
 for stale in ("MAX_SIDE   = 1568", "copy each `<stem>/boxes.json`", "os.system(",
               "MAX_PAGES  = 6"):
