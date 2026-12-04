@@ -20,11 +20,17 @@ run without a word. It also refuses boxes that were produced for a page of a dif
 that fall outside the image (`crop_pages.page_fit_problems`), because that is the mislabelled-boxes
 failure and it is far cheaper to catch here than in a QC sheet.
 
+It also WARNS - without refusing - when a staged page carries no question-heading box (q/label like
+"Q1"). Cropping does not need one, but the marking step ties a table to the mark scheme through it
+(`scheme_index.map_answer_boxes` refuses a page without it), so this is the last free moment to say
+so before the crops are made and the OCR session is paid for.
+
 Nothing is written outside --stage. Nothing here touches the dataset, and no boxes are modified.
 """
 import argparse
 import json
 import os
+import re
 import sys
 import zipfile
 
@@ -38,6 +44,24 @@ from crop_pages import page_fit_problems  # noqa: E402
 
 IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff")
 SAFE = ("boxes.json", "overlay.png", "report.txt", "error.txt")
+# The same marker test scheme_index.question_markers uses to tie a table to a scheme question.
+QRE = re.compile(r"^Q\s*0*(\d+)$", re.IGNORECASE)
+
+
+def has_question_marker(box_list):
+    """True when some box carries q/label/id shaped like 'Q1'.
+
+    scheme_index.map_answer_boxes refuses a page without such a box, so the missing marker is worth
+    saying out loud here - but it is a warning, not a refusal: cropping works without it and not
+    every page carries an objective question.
+    """
+    for b in box_list:
+        if not isinstance(b, dict):
+            continue
+        for src in ("q", "label", "id"):
+            if QRE.match(str(b.get(src) or "").strip()):
+                return True
+    return False
 
 
 def bundle_stems(zf):
@@ -105,7 +129,7 @@ def main(argv=None):
     print("bundle : %s" % args.bundle)
     print("staged : %s" % args.stage)
     print("")
-    missing_page, no_boxes, empty, mismatch = [], [], [], []
+    missing_page, no_boxes, empty, mismatch, no_marker = [], [], [], [], []
     for stem in sorted(with_boxes):
         bp = os.path.join(args.stage, stem, "boxes.json")
         n = None
@@ -134,8 +158,18 @@ def main(argv=None):
             for status, msg in page_fit_problems(box_list, meta, page):
                 print("      %s: %s" % (status, msg))
                 mismatch.append("%s: %s" % (stem, msg))
+        if n and not has_question_marker(box_list):
+            no_marker.append(stem)
 
     print("")
+    if no_marker:
+        print("WARNING: %d stem(s) carry no question-heading box (q/label like \"Q1\"): %s"
+              % (len(no_marker), ", ".join(no_marker)))
+        print("Cropping still works, but the marking step ties a table to the mark scheme through "
+              "that heading box - scheme_index.map_answer_boxes refuses a page without one. If "
+              "these pages are going to be marked, re-run the locator for them with the printed "
+              "question heading line included in the boxes (the Kaggle notebook asks for it now).")
+        print("")
     if skipped:
         print("already staged, left untouched (pass --force to replace): %s" % ", ".join(skipped))
     if replaced:
