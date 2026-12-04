@@ -1,4 +1,4 @@
-# Locator Engine Manual Test Workspace
+# Locator Engine 
 
 This folder is for testing the C++ locator/crop engine with new exam pages without touching the main dataset.
 
