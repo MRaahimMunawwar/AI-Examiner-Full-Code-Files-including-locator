@@ -1,0 +1,23 @@
+2026-12-04 01:38:47,991 [INFO] Loaded marking scheme from: C:\Users\MAAZ MUNAWER\OneDrive - FAST National University\Documents\CS Master File\FYP\data\marking\mark_scheme.json
+2026-12-04 01:38:47,991 [INFO] === Processing Page: ../data/drive-download-20261001T164348Z-1-001/Anonymous 02/Anonymous 02_1.jpg for gate_allow ===
+2026-12-04 01:38:47,991 [INFO] [1/4] Reading pre-computed locator boxes: ../locator_engine/pages/boxes_cells_anon02.json
+2026-12-04 01:38:47,991 [INFO] Locator boxes: 54
+2026-12-04 01:38:47,991 [INFO] [2/4] Engine rule snapping + cropping: C:\Users\MAAZ MUNAWER\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\python.exe C:\Users\MAAZ MUNAWER\OneDrive - FAST National University\Documents\CS Master File\FYP\locator_engine\crop_pages.py --pages ../data/drive-download-20261001T164348Z-1-001/Anonymous 02/Anonymous 02_1.jpg --boxes ../locator_engine/pages/boxes_cells_anon02.json --out ../locator_engine/outputs/verify_2026-12-04/e2e_gate_allow\engine --threads 4
+2026-12-04 01:38:53,319 [INFO] [1/1] Anonymous 02_1               FLAGGED      boxes=54   crops=54   rules=14/2 identical=true (4.8s)
+        FLAGS: 11 of 24 answer crop(s) contain a printed row boundary
+
+log: ../locator_engine/outputs/verify_2026-12-04/e2e_gate_allow\engine\batch_log.csv
+1 page(s), 1 needing attention (failure or FLAGGED crops)
+2026-12-04 01:38:53,394 [INFO] [3/4] Engine produced 54 crop(s); rules h=14 v=2, identical=true
+2026-12-04 01:38:53,396 [INFO] Mapped 24 answer box(es) onto the scheme.
+2026-12-04 01:38:53,396 [INFO] [4/4] Using pre-computed transcriptions: ../locator_engine/outputs/verify_2026-12-04/_ocr_test/out/transcriptions_Anonymous 02_1.csv
+2026-12-04 01:38:53,463 [INFO] Results exported: ../locator_engine/outputs/verify_2026-12-04/e2e_gate_allow\gate_allow.result.json
+2026-12-04 01:38:53,463 [INFO] Transcriptions CSV exported: ../locator_engine/outputs/verify_2026-12-04/e2e_gate_allow\transcriptions_gate_allow.csv
+2026-12-04 01:38:53,463 [INFO] Box -> scheme mapping exported: ../locator_engine/outputs/verify_2026-12-04/e2e_gate_allow\mapping_gate_allow.txt
+
+==================================================
+GRADING SUMMARY for gate_allow:
+Score: 0.0 / 24.0
+Status: ok
+CROP FLAGS (--allow-flagged was used, these scores are contaminated): 11 of 24 answer crop(s) contain a printed row boundary
+==================================================

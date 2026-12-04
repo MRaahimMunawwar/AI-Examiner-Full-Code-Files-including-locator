@@ -1,0 +1,4 @@
+﻿stem,page,boxes_file,n_boxes,n_crops,rules_h,rules_v,identical,margins,n_answer,n_answer_straddle,n_answer_blank,flags,seconds,status,stderr_tail
+corrupt_boxes_page,outputs/verify_2026-12-04/_norules/pages\corrupt_boxes_page.png,outputs/verify_2026-12-04/_norules/boxes\corrupt_boxes_page.json,,,,,,,,,,,0.02,BAD_BOXES,"ram Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\decoder.py"", line 353, in raw_decode obj, end = self.scan_once(s, idx) ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 26 (char 25)"
+nob_boxes_page,outputs/verify_2026-12-04/_norules/pages\nob_boxes_page.png,,,,,,,,,,,,0.0,NO_BOXES,
+norules_page,outputs/verify_2026-12-04/_norules/pages\norules_page.png,outputs/verify_2026-12-04/_norules/boxes\norules_page.json,4,4,0,0,true,engine_default,2,0,0,,0.75,NO_RULES,

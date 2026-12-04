@@ -1,0 +1,2 @@
+﻿stem,page,boxes_file,n_boxes,n_crops,rules_h,rules_v,identical,margins,n_answer,n_answer_straddle,n_answer_blank,flags,seconds,status,stderr_tail
+Anonymous 02_1,../data/drive-download-20261001T164348Z-1-001/Anonymous 02/Anonymous 02_1.jpg,../locator_engine/pages/boxes_cells_anon02.json,54,54,14,2,true,rule_tight,24,11,8,11 of 24 answer crop(s) contain a printed row boundary,4.81,FLAGGED,

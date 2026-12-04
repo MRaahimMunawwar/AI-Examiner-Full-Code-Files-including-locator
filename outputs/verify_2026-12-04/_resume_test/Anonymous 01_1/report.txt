@@ -1,0 +1,17 @@
+backend=dryrun model=dryrun passes=1 stats={"passes": 1, "kept": 13, "dropped": 0}
+
+page 2668x3824, 13 boxes
+id                         kind      x1,y1-x2,y2              w      h flags
+anonymous_01_1_header_head header    157,417-2508,658      2351    241 
+anonymous_01_1_answer_q1   answer    157,444-2076,925      1919    481 
+anonymous_01_1_question_q1 question  2086,470-2508,711      422    241 
+anonymous_01_1_answer_q2   answer    157,979-2076,1461     1919    482 
+anonymous_01_1_question_q2 question  2086,1006-2508,1247    422    241 
+anonymous_01_1_answer_q3   answer    157,1514-2076,1996    1919    482 
+anonymous_01_1_question_q3 question  2086,1541-2508,1782    422    241 
+anonymous_01_1_answer_q4   answer    157,2050-2076,2531    1919    481 
+anonymous_01_1_question_q4 question  2086,2076-2508,2317    422    241 
+anonymous_01_1_answer_q5   answer    157,2585-2076,3067    1919    482 
+anonymous_01_1_question_q5 question  2086,2612-2508,2853    422    241 
+anonymous_01_1_answer_q6   answer    157,3120-2076,3602    1919    482 
+anonymous_01_1_question_q6 question  2086,3147-2508,3388    422    241 

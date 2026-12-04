@@ -62,11 +62,32 @@ def _make_backend(args):
     return BK.make_backend(args.backend, **kw)
 
 
+def _stem(page):
+    return os.path.splitext(os.path.basename(page))[0]
+
+
+def _already_done(args, page):
+    """--resume: a page whose boxes.json is already on disk is not asked again.
+
+    Only boxes.json counts as done. A page that failed leaves error.txt / raw_passN.txt but no
+    boxes.json, so it is retried on the next session instead of being silently skipped forever.
+    """
+    return bool(args.resume) and os.path.isfile(os.path.join(args.out, _stem(page), "boxes.json"))
+
+
 def cmd_propose(args):
     _guard(args.out)
     pages = _pages(args)
     if not pages:
         sys.exit("no page images found at %s" % args.page)
+    pending = [p for p in pages if not _already_done(args, p)]
+    if not pending:
+        # Nothing to run: do not pay for loading a 4B model just to skip every page.
+        print("nothing to do: all %d page(s) already have boxes.json (--resume)" % len(pages))
+        if args.zip:
+            _zip(args.out, args.zip)
+            print("bundle: %s" % args.zip)
+        return
     be = _make_backend(args)
     prompt = build_prompt(args.notes or "")
     if args.hlines and not os.path.exists(args.hlines):
@@ -74,9 +95,15 @@ def cmd_propose(args):
     if args.vlines and not os.path.exists(args.vlines):
         sys.exit("--vlines file missing: %s" % args.vlines)
     total = 0
+    skipped = 0
     for idx, page in enumerate(pages, 1):
-        stem = os.path.splitext(os.path.basename(page))[0]
+        stem = _stem(page)
         outdir = os.path.join(args.out, stem)
+        if _already_done(args, page):
+            skipped += 1
+            print("[%d/%d] %s: boxes.json already exists, skipping (--resume)" % (idx, len(pages), stem),
+                  flush=True)
+            continue
         os.makedirs(outdir, exist_ok=True)
         W, H = be.size(page)
         passes = []
@@ -140,7 +167,9 @@ def cmd_propose(args):
               % (idx, len(pages), stem, len(final), time.time() - t0, outdir), flush=True)
         if args.sleep:
             time.sleep(args.sleep)
-    print("wrote %d boxes across %d pages under %s" % (total, len(pages), args.out))
+    print("wrote %d boxes across %d page(s) under %s" % (total, len(pages) - skipped, args.out))
+    if skipped:
+        print("%d page(s) skipped by --resume" % skipped)
     if args.zip:
         _zip(args.out, args.zip)
         print("bundle: %s" % args.zip)
@@ -267,6 +296,9 @@ def build_parser():
     p.add_argument("--dry-rows", type=int, default=6)
     p.add_argument("--sleep", type=float, default=0.0, help="seconds between pages (rate limits)")
     p.add_argument("--ids-include-page", action="store_true", help="prefix crop ids with the page stem")
+    p.add_argument("--resume", action="store_true",
+                   help="skip pages that already have <out>/<stem>/boxes.json, so a session that "
+                        "runs out of GPU time can be continued without redoing finished pages")
     p.add_argument("--zip", default=None, help="also bundle the output dir into this zip")
     p.set_defaults(func=cmd_propose)
 

@@ -1,0 +1,5 @@
+﻿id,kind,q,x1,y1,x2,y2,crop,snapped,ink,flags
+question_r1c1,question,r1,10,20,110,120,crops\question_r1c1.png,,0.1200,
+question_r2c1,question,r1,10,20,110,120,crops\question_r2c1.png,,0.1200,
+answer_r1c2,answer,r1,10,20,110,120,crops\answer_r1c2.png,,0.1200,
+answer_r2c2,answer,r1,10,20,110,120,crops\answer_r2c2.png,,0.1200,

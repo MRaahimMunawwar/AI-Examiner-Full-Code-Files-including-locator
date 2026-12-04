@@ -1,0 +1,25 @@
+box                    qid  column idx  accepted
+answer_r2c2            Q1   col1   0    شریعت
+answer_r3c2            Q1   col1   1    جہاد
+answer_r4c2            Q1   col1   2    مغفرت
+answer_r5c2            Q1   col1   3    ترازو
+answer_r6c2            Q1   col1   4    فتنہ
+answer_r7c2            Q1   col1   5    جنت
+answer_r8c2            Q1   col1   6    نجات
+answer_r9c2            Q1   col1   7    فریضہ
+answer_r10c2           Q1   col1   8    وحی
+answer_r11c2           Q1   col1   9    حساب
+answer_r12c2           Q1   col1   10   مصیبت
+answer_r13c2           Q1   col1   11   رحمت
+answer_r2c4            Q1   col3   0    حجاب
+answer_r3c4            Q1   col3   1    ایمان
+answer_r4c4            Q1   col3   2    جہالت
+answer_r5c4            Q1   col3   3    رزق
+answer_r6c4            Q1   col3   4    حشر
+answer_r7c4            Q1   col3   5    فساد
+answer_r8c4            Q1   col3   6    طاقت
+answer_r9c4            Q1   col3   7    آگ | جہنم
+answer_r10c4           Q1   col3   8    توبہ
+answer_r11c4           Q1   col3   9    غفلت
+answer_r12c4           Q1   col3   10   شکر
+answer_r13c4           Q1   col3   11   نعمت

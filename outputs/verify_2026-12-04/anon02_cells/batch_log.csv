@@ -1,0 +1,2 @@
+﻿stem,page,boxes_file,n_boxes,n_crops,rules_h,rules_v,identical,margins,seconds,status,stderr_tail
+Anonymous 02_1,../data/drive-download-20261001T164348Z-1-001/Anonymous 02/Anonymous 02_1.jpg,pages/boxes_cells_anon02.json,54,54,14,2,true,rule_tight,5.85,OK,

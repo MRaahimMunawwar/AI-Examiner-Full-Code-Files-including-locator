@@ -1,0 +1,162 @@
+{
+ "boxes": [
+  {
+   "id": "anonymous_01_1_header_header",
+   "x1": 157,
+   "y1": 417,
+   "x2": 2508,
+   "y2": 658,
+   "kind": "header",
+   "label": "header",
+   "question": "name roll date",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_question_q1",
+   "x1": 2086,
+   "y1": 470,
+   "x2": 2508,
+   "y2": 711,
+   "kind": "question",
+   "q": 1,
+   "label": "q01",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_answer_q1",
+   "x1": 157,
+   "y1": 444,
+   "x2": 2076,
+   "y2": 925,
+   "kind": "answer",
+   "q": 1,
+   "label": "a01",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_question_q2",
+   "x1": 2086,
+   "y1": 1006,
+   "x2": 2508,
+   "y2": 1247,
+   "kind": "question",
+   "q": 2,
+   "label": "q02",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_answer_q2",
+   "x1": 157,
+   "y1": 979,
+   "x2": 2076,
+   "y2": 1461,
+   "kind": "answer",
+   "q": 2,
+   "label": "a02",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_question_q3",
+   "x1": 2086,
+   "y1": 1541,
+   "x2": 2508,
+   "y2": 1782,
+   "kind": "question",
+   "q": 3,
+   "label": "q03",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_answer_q3",
+   "x1": 157,
+   "y1": 1514,
+   "x2": 2076,
+   "y2": 1996,
+   "kind": "answer",
+   "q": 3,
+   "label": "a03",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_question_q4",
+   "x1": 2086,
+   "y1": 2076,
+   "x2": 2508,
+   "y2": 2317,
+   "kind": "question",
+   "q": 4,
+   "label": "q04",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_answer_q4",
+   "x1": 157,
+   "y1": 2050,
+   "x2": 2076,
+   "y2": 2531,
+   "kind": "answer",
+   "q": 4,
+   "label": "a04",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_question_q5",
+   "x1": 2086,
+   "y1": 2612,
+   "x2": 2508,
+   "y2": 2853,
+   "kind": "question",
+   "q": 5,
+   "label": "q05",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_answer_q5",
+   "x1": 157,
+   "y1": 2585,
+   "x2": 2076,
+   "y2": 3067,
+   "kind": "answer",
+   "q": 5,
+   "label": "a05",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_question_q6",
+   "x1": 2086,
+   "y1": 3147,
+   "x2": 2508,
+   "y2": 3388,
+   "kind": "question",
+   "q": 6,
+   "label": "q06",
+   "pass": 0
+  },
+  {
+   "id": "anonymous_01_1_answer_q6",
+   "x1": 157,
+   "y1": 3120,
+   "x2": 2076,
+   "y2": 3602,
+   "kind": "answer",
+   "q": 6,
+   "label": "a06",
+   "pass": 0
+  }
+ ],
+ "meta": {
+  "page": "pages/Anonymous 01_1.jpg",
+  "width": 2668,
+  "height": 3824,
+  "backend": "dryrun",
+  "model": "dryrun",
+  "passes": 1,
+  "stats": {
+   "passes": 1,
+   "kept": 13,
+   "dropped": 0
+  },
+  "seconds": 0.0,
+  "coord_space": "pixels, x1y1 exclusive x2y2"
+ }
+}

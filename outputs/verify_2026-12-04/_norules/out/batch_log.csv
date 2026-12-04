@@ -1,0 +1,2 @@
+﻿stem,page,boxes_file,n_boxes,n_crops,rules_h,rules_v,identical,margins,n_answer,n_answer_straddle,n_answer_blank,flags,seconds,status,stderr_tail
+norules_page,outputs/verify_2026-12-04/_norules/pages\norules_page.png,outputs/verify_2026-12-04/_norules/boxes\norules_page.json,4,4,0,0,true,engine_default,2,0,0,,0.85,NO_RULES,

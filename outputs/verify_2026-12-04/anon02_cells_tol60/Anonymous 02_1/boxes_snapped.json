@@ -1,0 +1,926 @@
+{
+ "boxes": [
+  {
+   "id": "question_qclo_01",
+   "x1": 87,
+   "y1": 1644,
+   "x2": 2168,
+   "y2": 1792,
+   "kind": "question",
+   "q": "CLO #01",
+   "label": "CLO #01",
+   "question": "Identify and explain commonly used Qur'anic vocabulary, grammatical structures, and basic phrases to develop an understanding of selected Qur'anic verses.",
+   "votes": 3,
+   "snapped": [
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_qq1",
+   "x1": 87,
+   "y1": 1792,
+   "x2": 2261,
+   "y2": 1872,
+   "kind": "question",
+   "q": "Q1",
+   "label": "Q1",
+   "question": "Write down the meaning of the following words (24):",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "right"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r1c1",
+   "x1": 105,
+   "y1": 1984,
+   "x2": 305,
+   "y2": 2066,
+   "kind": "question",
+   "label": "r1c1",
+   "question": "Word",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r1c2",
+   "x1": 668,
+   "y1": 1984,
+   "x2": 931,
+   "y2": 2066,
+   "kind": "question",
+   "label": "r1c2",
+   "question": "Meaning",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r1c3",
+   "x1": 1231,
+   "y1": 1984,
+   "x2": 1399,
+   "y2": 2066,
+   "kind": "question",
+   "label": "r1c3",
+   "question": "Word",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r1c4",
+   "x1": 1739,
+   "y1": 1984,
+   "x2": 2009,
+   "y2": 2066,
+   "kind": "question",
+   "label": "r1c4",
+   "question": "Meaning",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r2c1",
+   "x1": 105,
+   "y1": 2066,
+   "x2": 305,
+   "y2": 2180,
+   "kind": "question",
+   "label": "r2c1",
+   "question": "الشريعة",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r2c2",
+   "x1": 668,
+   "y1": 2066,
+   "x2": 931,
+   "y2": 2180,
+   "kind": "answer",
+   "label": "r2c2",
+   "question": "Shariah",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r2c3",
+   "x1": 1231,
+   "y1": 2066,
+   "x2": 1399,
+   "y2": 2180,
+   "kind": "question",
+   "label": "r2c3",
+   "question": "الحجاب",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r2c4",
+   "x1": 1739,
+   "y1": 2066,
+   "x2": 2009,
+   "y2": 2180,
+   "kind": "answer",
+   "label": "r2c4",
+   "question": "veil",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r3c1",
+   "x1": 105,
+   "y1": 2180,
+   "x2": 305,
+   "y2": 2295,
+   "kind": "question",
+   "label": "r3c1",
+   "question": "الجهاد",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r3c2",
+   "x1": 668,
+   "y1": 2180,
+   "x2": 931,
+   "y2": 2295,
+   "kind": "answer",
+   "label": "r3c2",
+   "question": "Collective effort of muslims. / جهاد",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r3c3",
+   "x1": 1231,
+   "y1": 2180,
+   "x2": 1399,
+   "y2": 2295,
+   "kind": "question",
+   "label": "r3c3",
+   "question": "الإيمان",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r3c4",
+   "x1": 1739,
+   "y1": 2180,
+   "x2": 2009,
+   "y2": 2295,
+   "kind": "answer",
+   "label": "r3c4",
+   "question": "Faith",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r4c1",
+   "x1": 105,
+   "y1": 2295,
+   "x2": 305,
+   "y2": 2409,
+   "kind": "question",
+   "label": "r4c1",
+   "question": "المغفرة",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r4c2",
+   "x1": 668,
+   "y1": 2295,
+   "x2": 931,
+   "y2": 2409,
+   "kind": "answer",
+   "label": "r4c2",
+   "question": "Forgiveness",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r4c3",
+   "x1": 1231,
+   "y1": 2295,
+   "x2": 1399,
+   "y2": 2409,
+   "kind": "question",
+   "label": "r4c3",
+   "question": "الحاجة",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r4c4",
+   "x1": 1739,
+   "y1": 2295,
+   "x2": 2009,
+   "y2": 2409,
+   "kind": "answer",
+   "label": "r4c4",
+   "question": "Ignorance",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r5c1",
+   "x1": 105,
+   "y1": 2409,
+   "x2": 305,
+   "y2": 2522,
+   "kind": "question",
+   "label": "r5c1",
+   "question": "الميزان",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r5c2",
+   "x1": 668,
+   "y1": 2409,
+   "x2": 931,
+   "y2": 2522,
+   "kind": "answer",
+   "label": "r5c2",
+   "question": "Balance",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r5c3",
+   "x1": 1231,
+   "y1": 2409,
+   "x2": 1399,
+   "y2": 2522,
+   "kind": "question",
+   "label": "r5c3",
+   "question": "الرزق",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r5c4",
+   "x1": 1739,
+   "y1": 2409,
+   "x2": 2009,
+   "y2": 2522,
+   "kind": "answer",
+   "label": "r5c4",
+   "question": "Provision",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r6c1",
+   "x1": 105,
+   "y1": 2522,
+   "x2": 305,
+   "y2": 2753,
+   "kind": "question",
+   "label": "r6c1",
+   "question": "الفتنة",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r6c2",
+   "x1": 668,
+   "y1": 2522,
+   "x2": 931,
+   "y2": 2753,
+   "kind": "answer",
+   "label": "r6c2",
+   "question": "Trial",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r6c3",
+   "x1": 1231,
+   "y1": 2522,
+   "x2": 1399,
+   "y2": 2753,
+   "kind": "question",
+   "label": "r6c3",
+   "question": "الحشر",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r6c4",
+   "x1": 1739,
+   "y1": 2522,
+   "x2": 2009,
+   "y2": 2753,
+   "kind": "answer",
+   "label": "r6c4",
+   "question": "Gathering",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r7c1",
+   "x1": 105,
+   "y1": 2753,
+   "x2": 305,
+   "y2": 2868,
+   "kind": "question",
+   "label": "r7c1",
+   "question": "الجنة",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r7c2",
+   "x1": 668,
+   "y1": 2753,
+   "x2": 931,
+   "y2": 2868,
+   "kind": "answer",
+   "label": "r7c2",
+   "question": "Heaven",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r7c3",
+   "x1": 1231,
+   "y1": 2753,
+   "x2": 1399,
+   "y2": 2868,
+   "kind": "question",
+   "label": "r7c3",
+   "question": "الفساد",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r7c4",
+   "x1": 1739,
+   "y1": 2753,
+   "x2": 2009,
+   "y2": 2868,
+   "kind": "answer",
+   "label": "r7c4",
+   "question": "Corruption",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r8c1",
+   "x1": 105,
+   "y1": 2868,
+   "x2": 305,
+   "y2": 2984,
+   "kind": "question",
+   "label": "r8c1",
+   "question": "النجاة",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r8c2",
+   "x1": 668,
+   "y1": 2868,
+   "x2": 931,
+   "y2": 2984,
+   "kind": "answer",
+   "label": "r8c2",
+   "question": "Salvation / Freedom",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r8c3",
+   "x1": 1231,
+   "y1": 2868,
+   "x2": 1399,
+   "y2": 2984,
+   "kind": "question",
+   "label": "r8c3",
+   "question": "الطاعة",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r8c4",
+   "x1": 1739,
+   "y1": 2868,
+   "x2": 2009,
+   "y2": 2984,
+   "kind": "answer",
+   "label": "r8c4",
+   "question": "Obedience",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r9c1",
+   "x1": 105,
+   "y1": 2984,
+   "x2": 305,
+   "y2": 3073,
+   "kind": "question",
+   "label": "r9c1",
+   "question": "الفرضة",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r9c2",
+   "x1": 668,
+   "y1": 2984,
+   "x2": 931,
+   "y2": 3073,
+   "kind": "answer",
+   "label": "r9c2",
+   "question": "تَرْفِيق",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r9c3",
+   "x1": 1231,
+   "y1": 2984,
+   "x2": 1399,
+   "y2": 3073,
+   "kind": "question",
+   "label": "r9c3",
+   "question": "النار",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r9c4",
+   "x1": 1739,
+   "y1": 2984,
+   "x2": 2009,
+   "y2": 3073,
+   "kind": "answer",
+   "label": "r9c4",
+   "question": "Hell fire",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r10c1",
+   "x1": 105,
+   "y1": 3073,
+   "x2": 305,
+   "y2": 3238,
+   "kind": "question",
+   "label": "r10c1",
+   "question": "الوحي",
+   "votes": 3,
+   "snapped": [
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r10c2",
+   "x1": 668,
+   "y1": 3073,
+   "x2": 931,
+   "y2": 3238,
+   "kind": "answer",
+   "label": "r10c2",
+   "question": "Revelation",
+   "votes": 3,
+   "snapped": [
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r10c3",
+   "x1": 1231,
+   "y1": 3073,
+   "x2": 1399,
+   "y2": 3238,
+   "kind": "question",
+   "label": "r10c3",
+   "question": "العوبة",
+   "votes": 3,
+   "snapped": [
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r10c4",
+   "x1": 1739,
+   "y1": 3073,
+   "x2": 2009,
+   "y2": 3238,
+   "kind": "answer",
+   "label": "r10c4",
+   "question": "Repentance",
+   "votes": 3,
+   "snapped": [
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r11c1",
+   "x1": 105,
+   "y1": 3238,
+   "x2": 305,
+   "y2": 3319,
+   "kind": "question",
+   "label": "r11c1",
+   "question": "الحساب",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r11c2",
+   "x1": 668,
+   "y1": 3238,
+   "x2": 931,
+   "y2": 3319,
+   "kind": "answer",
+   "label": "r11c2",
+   "question": "Account",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r11c3",
+   "x1": 1231,
+   "y1": 3238,
+   "x2": 1399,
+   "y2": 3319,
+   "kind": "question",
+   "label": "r11c3",
+   "question": "الفقفة",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r11c4",
+   "x1": 1739,
+   "y1": 3238,
+   "x2": 2009,
+   "y2": 3319,
+   "kind": "answer",
+   "label": "r11c4",
+   "question": "تَعَفَّ",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r12c1",
+   "x1": 105,
+   "y1": 3319,
+   "x2": 305,
+   "y2": 3482,
+   "kind": "question",
+   "label": "r12c1",
+   "question": "المصيبة",
+   "votes": 3,
+   "snapped": [
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r12c2",
+   "x1": 668,
+   "y1": 3319,
+   "x2": 931,
+   "y2": 3482,
+   "kind": "answer",
+   "label": "r12c2",
+   "question": "misfortune",
+   "votes": 3,
+   "snapped": [
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r12c3",
+   "x1": 1231,
+   "y1": 3319,
+   "x2": 1399,
+   "y2": 3482,
+   "kind": "question",
+   "label": "r12c3",
+   "question": "الشكر",
+   "votes": 3,
+   "snapped": [
+    "bottom"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r12c4",
+   "x1": 1739,
+   "y1": 3319,
+   "x2": 2009,
+   "y2": 3482,
+   "kind": "answer",
+   "label": "r12c4",
+   "question": "Grateful",
+   "votes": 3,
+   "snapped": [
+    "bottom",
+    "left"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r13c1",
+   "x1": 105,
+   "y1": 3482,
+   "x2": 305,
+   "y2": 3512,
+   "kind": "question",
+   "label": "r13c1",
+   "question": "الرحمة",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r13c2",
+   "x1": 668,
+   "y1": 3482,
+   "x2": 931,
+   "y2": 3512,
+   "kind": "answer",
+   "label": "r13c2",
+   "question": "Blessing",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "question_r13c3",
+   "x1": 1231,
+   "y1": 3482,
+   "x2": 1399,
+   "y2": 3512,
+   "kind": "question",
+   "label": "r13c3",
+   "question": "العمة",
+   "votes": 3,
+   "snapped": [
+    "top"
+   ],
+   "pass": 0
+  },
+  {
+   "id": "answer_r13c4",
+   "x1": 1739,
+   "y1": 3482,
+   "x2": 2009,
+   "y2": 3512,
+   "kind": "answer",
+   "label": "r13c4",
+   "question": "Blessing",
+   "votes": 3,
+   "snapped": [
+    "top",
+    "left"
+   ],
+   "pass": 0
+  }
+ ],
+ "meta": {
+  "page": "../data/drive-download-20261001T164348Z-1-001/Anonymous 02/Anonymous 02_1.jpg",
+  "width": 2344,
+  "height": 3512,
+  "backend": "hf",
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "passes": 3,
+  "stats": {
+   "passes": 3,
+   "kept": 55,
+   "dropped": 0
+  },
+  "seconds": 1914.0,
+  "coord_space": "pixels, x1y1 exclusive x2y2",
+  "provenance": "Qwen3-VL 3-pass cell run on Anonymous 02 page 1 (2344x3512). Recovered by inverting the rescale stored in boxes_cells_anon01.json, which had been rescaled to 2668x3824 and mislabelled as Anonymous 01.",
+  "snapped": {
+   "rules": {
+    "h": 14,
+    "v": 2
+   },
+   "moved": {
+    "top": 45,
+    "bottom": 41,
+    "left": 13,
+    "right": 1
+   },
+   "bands_suppressed": {
+    "h": {
+     "rows": [
+      [
+       0,
+       51
+      ],
+      [
+       3092,
+       3104
+      ],
+      [
+       3317,
+       3333
+      ],
+      [
+       3430,
+       3452
+      ]
+     ],
+     "cols": []
+    },
+    "v": {
+     "rows": [
+      [
+       0,
+       58
+      ],
+      [
+       68,
+       106
+      ]
+     ],
+     "cols": []
+    }
+   }
+  }
+ }
+}

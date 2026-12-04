@@ -1,0 +1,2 @@
+﻿stem,page,boxes_file,n_boxes,n_crops,rules_h,rules_v,identical,margins,n_answer,n_answer_straddle,n_answer_blank,flags,seconds,status,stderr_tail
+Anonymous 01_1,pages/Anonymous 01_1.jpg,outputs/verify_2026-12-04/_fixture_boxes/Anonymous 01_1.json,48,48,15,5,true,rule_tight,24,0,0,,6.92,OK,

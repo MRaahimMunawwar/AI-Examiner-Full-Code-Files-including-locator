@@ -1,0 +1,394 @@
+{
+  "student_id": "gate_allow",
+  "total_score": 0.0,
+  "total_marks": 24.0,
+  "items": [
+    {
+      "box_id": "answer_r2c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 0,
+      "prompt_word": "الشريعة",
+      "accepted_answers": [
+        "شریعت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r3c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 1,
+      "prompt_word": "الجهاد",
+      "accepted_answers": [
+        "جہاد"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r4c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 2,
+      "prompt_word": "المغفرة",
+      "accepted_answers": [
+        "مغفرت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r5c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 3,
+      "prompt_word": "الميزان",
+      "accepted_answers": [
+        "ترازو"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r6c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 4,
+      "prompt_word": "الفتنة",
+      "accepted_answers": [
+        "فتنہ"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r7c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 5,
+      "prompt_word": "الجنة",
+      "accepted_answers": [
+        "جنت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r8c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 6,
+      "prompt_word": "النجاة",
+      "accepted_answers": [
+        "نجات"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r9c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 7,
+      "prompt_word": "الفريضة",
+      "accepted_answers": [
+        "فریضہ"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r10c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 8,
+      "prompt_word": "الوحي",
+      "accepted_answers": [
+        "وحی"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r11c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 9,
+      "prompt_word": "الحساب",
+      "accepted_answers": [
+        "حساب"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r12c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 10,
+      "prompt_word": "المصيبة",
+      "accepted_answers": [
+        "مصیبت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r13c2",
+      "qid": "Q1",
+      "column": "col1",
+      "idx": 11,
+      "prompt_word": "الرحمة",
+      "accepted_answers": [
+        "رحمت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r2c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 0,
+      "prompt_word": "الحجاب",
+      "accepted_answers": [
+        "حجاب"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r3c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 1,
+      "prompt_word": "الإيمان",
+      "accepted_answers": [
+        "ایمان"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r4c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 2,
+      "prompt_word": "الجاهلية",
+      "accepted_answers": [
+        "جہالت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r5c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 3,
+      "prompt_word": "الرزق",
+      "accepted_answers": [
+        "رزق"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r6c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 4,
+      "prompt_word": "الحشر",
+      "accepted_answers": [
+        "حشر"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r7c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 5,
+      "prompt_word": "الفساد",
+      "accepted_answers": [
+        "فساد"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r8c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 6,
+      "prompt_word": "الطاعة",
+      "accepted_answers": [
+        "طاقت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r9c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 7,
+      "prompt_word": "النار",
+      "accepted_answers": [
+        "آگ",
+        "جہنم"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r10c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 8,
+      "prompt_word": "التوبة",
+      "accepted_answers": [
+        "توبہ"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r11c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 9,
+      "prompt_word": "الغفلة",
+      "accepted_answers": [
+        "غفلت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r12c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 10,
+      "prompt_word": "الشكر",
+      "accepted_answers": [
+        "شکر"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    },
+    {
+      "box_id": "answer_r13c4",
+      "qid": "Q1",
+      "column": "col3",
+      "idx": 11,
+      "prompt_word": "النعمة",
+      "accepted_answers": [
+        "نعمت"
+      ],
+      "transcription": "SEEDED",
+      "score": 0.0,
+      "max_marks": 1.0,
+      "strategy": "semantic_with_synonyms",
+      "status": "graded"
+    }
+  ],
+  "status": "ok",
+  "reader_ready": false,
+  "page": "../data/drive-download-20261001T164348Z-1-001/Anonymous 02/Anonymous 02_1.jpg",
+  "boxes": "../locator_engine/pages/boxes_cells_anon02.json",
+  "crop_flags": "11 of 24 answer crop(s) contain a printed row boundary",
+  "engine": {
+    "out": "../locator_engine/outputs/verify_2026-12-04/e2e_gate_allow\\engine",
+    "log": {
+      "stem": "Anonymous 02_1",
+      "page": "../data/drive-download-20261001T164348Z-1-001/Anonymous 02/Anonymous 02_1.jpg",
+      "boxes_file": "../locator_engine/pages/boxes_cells_anon02.json",
+      "n_boxes": "54",
+      "n_crops": "54",
+      "rules_h": "14",
+      "rules_v": "2",
+      "identical": "true",
+      "margins": "rule_tight",
+      "n_answer": "24",
+      "n_answer_straddle": "11",
+      "n_answer_blank": "8",
+      "flags": "11 of 24 answer crop(s) contain a printed row boundary",
+      "seconds": "4.81",
+      "status": "FLAGGED",
+      "stderr_tail": ""
+    }
+  }
+}

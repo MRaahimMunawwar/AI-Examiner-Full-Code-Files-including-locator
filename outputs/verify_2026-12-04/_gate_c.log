@@ -1,0 +1,5 @@
+[1/1] Anonymous 01_1               FLAGGED      boxes=54   crops=54   rules=15/5 identical=true (6.6s)
+        FLAGS: 6 of 24 answer crop(s) contain a printed row boundary
+
+log: outputs/verify_2026-12-04/_gate_anon01_mislabeled\batch_log.csv
+1 page(s), 1 needing attention (failure or FLAGGED crops)

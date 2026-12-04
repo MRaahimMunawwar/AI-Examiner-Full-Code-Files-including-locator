@@ -1,0 +1,61 @@
+{
+ "boxes": [
+  {
+   "id": "nr_q1",
+   "x1": 120,
+   "y1": 200,
+   "x2": 520,
+   "y2": 300,
+   "kind": "question",
+   "q": "q1"
+  },
+  {
+   "id": "nr_a1",
+   "x1": 600,
+   "y1": 200,
+   "x2": 1100,
+   "y2": 300,
+   "kind": "answer",
+   "q": "q1"
+  },
+  {
+   "id": "nr_q2",
+   "x1": 120,
+   "y1": 500,
+   "x2": 520,
+   "y2": 600,
+   "kind": "question",
+   "q": "q2"
+  },
+  {
+   "id": "nr_a2",
+   "x1": 600,
+   "y1": 500,
+   "x2": 1100,
+   "y2": 600,
+   "kind": "answer",
+   "q": "q2"
+  }
+ ],
+ "meta": {
+  "fixture": "synthetic, no printed rules",
+  "page": "outputs/verify_2026-12-04/_norules/pages\\norules_page.png",
+  "snapped": {
+   "rules": {
+    "h": 0,
+    "v": 0
+   },
+   "moved": {},
+   "bands_suppressed": {
+    "h": {
+     "rows": [],
+     "cols": []
+    },
+    "v": {
+     "rows": [],
+     "cols": []
+    }
+   }
+  }
+ }
+}
