@@ -270,6 +270,25 @@ err, out = run_preflight(None)
 note(err is None and "PREFLIGHT skipped" in out,
      "preflight is non-fatal when the processor cannot be loaded (%s)" % (err or "ok"))
 
+print("=== scenario E2: a mixed batch must be measured on its BIGGEST page ===")
+# The processor cap binds on the largest image. Measuring only the first staged file would let a
+# large page through unchecked, and this dataset really does mix 2668x3824 and 2344x3512 pages.
+_big = os.path.join(WORK, "pages", "BigPage.jpg")
+from PIL import Image as _PILImage  # noqa: E402 - scenario F imports it again; E2 needs it first
+_PILImage.new("RGB", (3000, 4500), "white").save(_big)
+try:
+    err, out = run_preflight(Qwen3VLProcessor(scale=1.0))
+    note(err is None and "PREFLIGHT OK" in out,
+         "preflight still passes on the bigger page (%s)" % (err or "ok"))
+    note("BigPage.jpg" in out and "3000x4500" in out,
+         "preflight measured the largest staged page, not the first one")
+    err, out = run_preflight(Qwen3VLProcessor(scale=0.5))
+    note(err is not None and "PREFLIGHT FAILED" in str(err),
+         "a downsample on the biggest page still stops the run (%s)" % err)
+finally:
+    if os.path.isfile(_big):
+        os.remove(_big)
+
 print("=== scenario F: the 1:1 review cell ===")
 # This cell used to read `done[0]`, and nothing in the notebook ever defined `done`: it died with
 # a NameError AFTER the GPU session had been paid for. It now derives the list itself.
